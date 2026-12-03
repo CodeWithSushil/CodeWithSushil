@@ -109,6 +109,7 @@ Current Goal: Building scalable developer tools 🚀
 ---
 
 ### Join PHP/Laravel community
+[![/dev/null activity](https://dev-null.sh/@CodeWithSushil/graph.svg)](https://dev-null.sh/@CodeWithSushil)
 [![LaravelArtisans](https://img.shields.io/badge/LaravelArtisans-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&https://telegram.me/LaravelArtisans)](https://telegram.me/LaravelArtisans)
 
 ### ⚡ Recent Activity
