@@ -114,11 +114,11 @@ Current Goal: Building scalable developer tools 🚀
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Ashishkumbhar01/nova-admin/pull/1) in [Ashishkumbhar01/nova-admin](https://github.com/Ashishkumbhar01/nova-admin)
-2. 💪 Opened PR [#1](https://github.com/Ashishkumbhar01/nova-admin/pull/1) in [Ashishkumbhar01/nova-admin](https://github.com/Ashishkumbhar01/nova-admin)
-3. 🗣 Commented on [#33526](https://github.com/termux/termux-packages/pull/33526#issuecomment-7334392355) in [termux/termux-packages](https://github.com/termux/termux-packages)
-4. 🚀 Published release [v1.0.0](https://github.com/CodeWithSushil/supabase-client/releases/tag/v1.0.0) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
-5. 🗣 Commented on [#2105](https://github.com/php/web-php/pull/2105#issuecomment-7090878519) in [php/web-php](https://github.com/php/web-php)
+1. 🚀 Published release [v0.1.0](https://github.com/codebysushil/login-registration/releases/tag/v0.1.0) in [codebysushil/login-registration](https://github.com/codebysushil/login-registration)
+2. 🎉 Merged PR [#16](https://github.com/codebysushil/login-registration/pull/16) in [codebysushil/login-registration](https://github.com/codebysushil/login-registration)
+3. 💪 Opened PR [#16](https://github.com/codebysushil/login-registration/pull/16) in [codebysushil/login-registration](https://github.com/codebysushil/login-registration)
+4. 🎉 Merged PR [#1](https://github.com/Ashishkumbhar01/nova-admin/pull/1) in [Ashishkumbhar01/nova-admin](https://github.com/Ashishkumbhar01/nova-admin)
+5. 💪 Opened PR [#1](https://github.com/Ashishkumbhar01/nova-admin/pull/1) in [Ashishkumbhar01/nova-admin](https://github.com/Ashishkumbhar01/nova-admin)
 <!--END_SECTION:activity-->
 
 ---
