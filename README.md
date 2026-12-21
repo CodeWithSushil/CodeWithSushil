@@ -114,11 +114,11 @@ Current Goal: Building scalable developer tools 🚀
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/CodeWithSushil/supabase-client/pull/3) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
-2. 💪 Opened PR [#3](https://github.com/CodeWithSushil/supabase-client/pull/3) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
-3. 🎉 Merged PR [#2](https://github.com/CodeWithSushil/supabase-client/pull/2) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
-4. 💪 Opened PR [#2](https://github.com/CodeWithSushil/supabase-client/pull/2) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
-5. 🚀 Published release [v2.0.1](https://github.com/CodeWithSushil/supabase-client/releases/tag/v2.0.1) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
+1. 🚀 Published release [v0.1.1](https://github.com/CodeWithSushil/brushcss/releases/tag/v0.1.1) in [CodeWithSushil/brushcss](https://github.com/CodeWithSushil/brushcss)
+2. 🚀 Published release [v0.1.0](https://github.com/CodeWithSushil/brushcss/releases/tag/v0.1.0) in [CodeWithSushil/brushcss](https://github.com/CodeWithSushil/brushcss)
+3. 🎉 Merged PR [#3](https://github.com/CodeWithSushil/supabase-client/pull/3) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
+4. 💪 Opened PR [#3](https://github.com/CodeWithSushil/supabase-client/pull/3) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
+5. 🎉 Merged PR [#2](https://github.com/CodeWithSushil/supabase-client/pull/2) in [CodeWithSushil/supabase-client](https://github.com/CodeWithSushil/supabase-client)
 <!--END_SECTION:activity-->
 
 ---
