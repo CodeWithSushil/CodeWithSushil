@@ -114,11 +114,11 @@ Current Goal: Building scalable developer tools 🚀
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.2.0](https://github.com/CodeWithSushil/brushcss/releases/tag/v0.2.0) in [CodeWithSushil/brushcss](https://github.com/CodeWithSushil/brushcss)
-2. 🎉 Merged PR [#77](https://github.com/CodeWithSushil/brushcss/pull/77) in [CodeWithSushil/brushcss](https://github.com/CodeWithSushil/brushcss)
-3. 💪 Opened PR [#77](https://github.com/CodeWithSushil/brushcss/pull/77) in [CodeWithSushil/brushcss](https://github.com/CodeWithSushil/brushcss)
-4. 🚀 Published release [v0.1.1](https://github.com/CodeWithSushil/brushcss/releases/tag/v0.1.1) in [CodeWithSushil/brushcss](https://github.com/CodeWithSushil/brushcss)
-5. 🚀 Published release [v0.1.0](https://github.com/CodeWithSushil/brushcss/releases/tag/v0.1.0) in [CodeWithSushil/brushcss](https://github.com/CodeWithSushil/brushcss)
+1. 🎉 Merged PR [#15](https://github.com/CodeWithSushil/sushilkumar/pull/15) in [CodeWithSushil/sushilkumar](https://github.com/CodeWithSushil/sushilkumar)
+2. 💪 Opened PR [#15](https://github.com/CodeWithSushil/sushilkumar/pull/15) in [CodeWithSushil/sushilkumar](https://github.com/CodeWithSushil/sushilkumar)
+3. 🎉 Merged PR [#14](https://github.com/CodeWithSushil/sushilkumar/pull/14) in [CodeWithSushil/sushilkumar](https://github.com/CodeWithSushil/sushilkumar)
+4. 💪 Opened PR [#14](https://github.com/CodeWithSushil/sushilkumar/pull/14) in [CodeWithSushil/sushilkumar](https://github.com/CodeWithSushil/sushilkumar)
+5. 🚀 Published release [v0.2.0](https://github.com/CodeWithSushil/brushcss/releases/tag/v0.2.0) in [CodeWithSushil/brushcss](https://github.com/CodeWithSushil/brushcss)
 <!--END_SECTION:activity-->
 
 ---
